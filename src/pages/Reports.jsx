@@ -3,7 +3,6 @@ import { useApp } from "../context/AppContext";
 import { monthKey, sum, groupByCategory, money, download } from "../utils/helpers";
 import { StatCard } from "../components/StatCard";
 import { ProgressBar } from "../components/ProgressBar";
-import { CurrencyCard } from "../components/CurrencyCard";
 
 export function Reports() {
   const { txs, notify } = useApp();
@@ -76,7 +75,6 @@ export function Reports() {
           ))}
         </div>
       </div>
-      <CurrencyCard amount={expense || 1000} />
     </div>
   );
 }
