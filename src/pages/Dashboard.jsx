@@ -8,6 +8,7 @@ import { DueSoon } from "../components/DueSoon";
 import { StatCard } from "../components/StatCard";
 import { ProgressBar } from "../components/ProgressBar";
 import { SpendingCoach } from "../components/SpendingCoach";
+import { DailyQuote } from "../components/DailyQuote";
 
 export function Dashboard() {
   const { txs, stats, budgets } = useApp();
@@ -101,6 +102,8 @@ export function Dashboard() {
         ))}
         <p><button type="button" className="btn ghost small" onClick={() => navigate("/transactions")}>See all transactions</button></p>
       </div>
+
+      <DailyQuote />
     </div>
   );
 }
