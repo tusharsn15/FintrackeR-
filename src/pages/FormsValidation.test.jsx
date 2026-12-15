@@ -15,6 +15,7 @@ function renderWithApp(ui) {
   );
 }
 
+
 describe("Login form validation", () => {
   it("validates register mode fields and clears errors on input", async () => {
     const user = userEvent.setup();
